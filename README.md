@@ -250,3 +250,7 @@ AGENTOPOLIS → CHAOS RANK
 
 GitHub: [wiredchaos/AGENTROPOLIS-CHAOS-RANK](https://github.com/wiredchaos/AGENTROPOLIS-CHAOS-RANK)  
 Live: [wiredchaos.github.io/AGENTROPOLIS-CHAOS-RANK](https://wiredchaos.github.io/AGENTROPOLIS-CHAOS-RANK/)
+
+## VIRAL54 (offline prototype)
+
+[Social Intelligence Grid](pages/viral54.html) · [Operating contract](docs/viral54.md). Manual imports only; no live platform integrations.
